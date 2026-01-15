@@ -1,15 +1,15 @@
 {
-	"required": true,
-	"minVersion": "0.8",
-	"package": "link.infra.mixintrace.mixin",
-	"compatibilityLevel": "JAVA_16",
-	"mixins": [
-		"MixinCrashReport",
-		"MixinCrashReportSection"
-	],
-	"client": [
-	],
-	"injectors": {
-		"defaultRequire": 1
-	}
+  "required": true,
+  "minVersion": "0.8",
+  "package": "link.infra.mixintrace.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MixinCrashReport",
+    "MixinCrashReportSection"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
 }
