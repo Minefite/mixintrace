@@ -8,11 +8,11 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-@Mixin(value = CrashReport.class)
+@Mixin(CrashReport.class)
 public abstract class MixinCrashReport {
 	@Shadow private StackTraceElement[] stackTrace;
 
-	@Inject(method = "addStackTrace", at = @At(value = "FIELD", target = "Lnet/minecraft/util/crash/CrashReport;otherSections:Ljava/util/List;"))
+	@Inject(method = "addDetails", at = @At(value = "FIELD", target = "Lnet/minecraft/util/crash/CrashReport;otherSections:Ljava/util/List;"))
 	private void mixintrace_addTrace(StringBuilder crashReportBuilder, CallbackInfo ci) {
 		int trailingNewlineCount = 0;
 		// Remove trailing \n
